@@ -1,0 +1,22 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.theads'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.itextpdf:itext7-core:7.2.5'
+    implementation 'org.apache.pdfbox:pdfbox:2.0.28'
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}
